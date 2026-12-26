@@ -1,6 +1,6 @@
 # Olá, me chamo Marcondes 👋
 
-Graduando em ciência da computação pela UFCA, com experiência prática em desenvolvimento Web, automação de processos e engenharia de dados. Tenho interesse em áreas relacionadas a arquitetura de software, engenharia de dados, e rede de computadores, buscando desenvolver soluções escaláveis e orientada a dados.
+Sou graduando em ciência da computação pela UFCA, em fase de conclusão, com experiência prática em desenvolvimento Web, automação de processos e engenharia de dados. Tenho interesse em áreas relacionadas a arquitetura de software, engenharia de dados, e rede de computadores, buscando desenvolver soluções escaláveis e orientada a dados.
 
 # 💻 Tecnologias:
 ### Frontend:
@@ -14,7 +14,7 @@ Graduando em ciência da computação pela UFCA, com experiência prática em de
 
 <div>
   <h6>
-    icones de skills apresentados no tópico habilidades criados por <a href="https://github.com/tandpfun"> @tandpfun </a> e disponíveis em <a href="https://skillicons.dev/">skillIcon</a>
+    Ícones de skills apresentados no tópico habilidades criados por <a href="https://github.com/tandpfun"> @tandpfun </a> e disponíveis em <a href="https://skillicons.dev/">skillIcon</a>
   </h6>
 </div>
 
@@ -24,8 +24,8 @@ Graduando em ciência da computação pela UFCA, com experiência prática em de
 
 <div>
   <h6>
-    cards de status do github criados por <a href="https://github.com/stats-organization"> @stats-organization
-   </a> e disponíveis em <a href="https://github-stats-extended.vercel.app/frontend/">GitHub Stats Extended</a>
+    Cards de status do github criados por <a href="https://github.com/stats-organization"> @stats-organization
+   </a> e disponíveis em <a href="https://github.com/stats-organization/github-stats-extended#card-types">GitHub Stats Extended</a>
   </h6>
 </div>
 
